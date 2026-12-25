@@ -20,6 +20,7 @@ For an empty repository, include its intended purpose, language, runtime, and im
 
 ## Contents
 
+- [Saving tokens in Claude Code](claude-code/token-saving.md): agent rules and settings that keep the context small.
 - [Bootstrap skill](skills/bootstrap-agent-instructions/SKILL.md): discovery, questions, progressive reference loading, and generation.
 - `agents.md`: original React application instructions, retained as the existing reference baseline.
 
